@@ -1,0 +1,17 @@
+:root{--bg:#14121a;--card:#1f1c28;--fg:#f2eff7;--dim:#b4adc2;--hi:#ffc93c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+header,main,footer{max-width:760px;margin:0 auto;padding:16px 20px}
+header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;border-bottom:1px solid var(--card)}
+.brand{font-weight:800;font-size:1.25rem;color:var(--fg);text-decoration:none}
+.brand span,h2{color:var(--hi)}
+nav{display:flex;flex-wrap:wrap;gap:4px 16px}
+a{color:var(--hi)}
+nav a{color:var(--dim);text-decoration:none;padding:6px 0}
+nav a[aria-current]{color:var(--fg);border-bottom:2px solid var(--hi)}
+a:focus-visible{outline:2px solid var(--hi);outline-offset:3px}
+h1{font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.2}
+h2{font-size:1.15rem;margin-top:2em}
+.card{background:var(--card);border-radius:12px;padding:4px 18px;margin:14px 0}
+.todo{background:var(--hi);color:#14121a;padding:0 6px;border-radius:4px;font-weight:700}
+footer{border-top:1px solid var(--card);color:var(--dim);font-size:.85rem}
